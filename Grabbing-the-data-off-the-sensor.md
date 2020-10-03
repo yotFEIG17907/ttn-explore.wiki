@@ -1,0 +1,8 @@
+I suppose I could run my own gateway and grab the data direct from that but as a start I will use the Things network [The Things Network](https://www.thethingsnetwork.org/). 
+
+The three components are:
+* Devices
+* Gateways
+* Applications
+
+The messages go from devices to gateways and then to applications. All messages are encrypted and there are access keys for device to gateway and from application to end user. Don't give out the access keys or store them in Github.
