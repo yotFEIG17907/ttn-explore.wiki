@@ -5,4 +5,6 @@ The three components are:
 * Gateways
 * Applications
 
+And there are integrations and payload formats, the message can be re-formatted as it travels through TTN and before it is made available to the application.
+
 The messages go from devices to gateways and then to applications. All messages are encrypted and there are access keys for device to gateway and from application to end user. Don't give out the access keys or store them in Github.
