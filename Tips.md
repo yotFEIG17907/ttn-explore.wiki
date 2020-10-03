@@ -1,0 +1,1 @@
+1. Don't include access keys in the software that is committed. Keep these in an .ini file or something else that is not committed. Any keys that are accidentally committed must be re-generated and the original discarded or otherwise invalidated.
