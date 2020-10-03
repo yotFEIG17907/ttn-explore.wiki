@@ -8,3 +8,15 @@ The three components are:
 And there are integrations and payload formats, the message can be re-formatted as it travels through TTN and before it is made available to the application.
 
 The messages go from devices to gateways and then to applications. All messages are encrypted and there are access keys for device to gateway and from application to end user. Don't give out the access keys or store them in Github.
+
+## Software Architecture
+
+All Python
+
+One application receives uplink messages from TTN via mitt and writes to a database. It has these parts:
+* Communication Class that sends messages to an interface
+* Interface converts the incoming message to an internal format and forwards to a listener interface
+* Listener implementation writes the messages to a database via an ORM.
+
+Another application reads the database and visualizes the data stream:
+* A web application - framework not yet determined, e.g. Flask.
