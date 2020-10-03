@@ -1,4 +1,3 @@
-## Gateway and Sensors
 This was a breeze to set up and register to my account on the Things Network.
 
 The ID of my gateway is XXXXXXXXXXXXXX as specified here: https://www.thethingsnetwork.org/docs/gateways/thethingsindoor/
