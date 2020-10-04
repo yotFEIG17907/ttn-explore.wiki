@@ -20,3 +20,7 @@ One application receives uplink messages from TTN via mitt and writes to a datab
 
 Another application reads the database and visualizes the data stream:
 * A web application - framework not yet determined, e.g. Flask.
+
+## Useful Links
+[http://oz123.github.io/writings/2019-06-16-Visualize-almost-anything-with-Grafana-and-Python/index.html]
+(http://oz123.github.io/writings/2019-06-16-Visualize-almost-anything-with-Grafana-and-Python/index.html)
