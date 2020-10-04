@@ -18,8 +18,11 @@ One application receives uplink messages from TTN via mitt and writes to a datab
 * Interface converts the incoming message to an internal format and forwards to a listener interface
 * Listener implementation writes the messages to a database via an ORM.
 
-Another application reads the database and visualizes the data stream:
-* A web application - framework not yet determined, e.g. Flask.
+Another application reads the database and provides the data as a JSON data source that can be read by Grafana:
+* A web application - framework not yet determined, e.g. Flask (got experience with it and it uses SSL)
+
+As described below Grafana can visualize any datasource that presents the appropriate interface. The example in the webpage
+below is for a JSON datasource. 
 
 ## Useful Links
 [http://oz123.github.io/writings/2019-06-16-Visualize-almost-anything-with-Grafana-and-Python/index.html]
