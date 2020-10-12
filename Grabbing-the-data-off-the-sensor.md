@@ -24,9 +24,10 @@ Another application reads the database and provides the data as a JSON data sour
 As described below Grafana can visualize any datasource that presents the appropriate interface. The example in the webpage
 below is for a JSON datasource.
 
-The TTN MQTT API Reference: [TTN MQTT API Reference](https://www.thethingsnetwork.org/docs/applications/mqtt/api.html)
-The RadioBridge Common Message Fields: [https://radiobridge.com/documents/Common%20Sensor%20Messages.pdf](https://radiobridge.com/documents/Common%20Sensor%20Messages.pdf)
-The RadioBridge Temp-Humidity Sensor Message Fields: [RadioBridge Air Temp and Humidity Sensor Users Guide](https://radiobridge.com/documents/Wireless%20Air%20Temp%20and%20Humidity%20Sensor%20User%20Guide.pdf)
+Links to protocol documents:
+* The TTN MQTT API Reference: [TTN MQTT API Reference](https://www.thethingsnetwork.org/docs/applications/mqtt/api.html)
+* The RadioBridge Common Message Fields: [https://radiobridge.com/documents/Common%20Sensor%20Messages.pdf](https://radiobridge.com/documents/Common%20Sensor%20Messages.pdf)
+* The RadioBridge Temp-Humidity Sensor Message Fields: [RadioBridge Air Temp and Humidity Sensor Users Guide](https://radiobridge.com/documents/Wireless%20Air%20Temp%20and%20Humidity%20Sensor%20User%20Guide.pdf)
 
 
 ## Useful Links
