@@ -32,6 +32,8 @@ Links to protocol documents:
 ## Troubleshooting
 When I started work on the separate application that creates the Data Source for Grafana and with the TTN application terminated or so I thought I noticed that the number of events continued to increase. Opening a terminal window "ps -ef | grep python" revealed there were two other instances of the lolevel_mqtt_2.py script running, one from Oct 23 and the other from Nov 1; this was even though PyCharm had been shut down. Clearly there is a problem that the programs had not stopped; maybe this explains the mqtt connection losses and the lost messages. I shut them both down and will start a new instance and see how it does.
 
+While getting rid of the zombie processes was a good thing it didn't solve the problem. I have now reduced the keep alive from 900 seconds to 60 seconds (which is the default) and see how it does. Will also down the road try the storage integration which stores 7 days of data and offers a REST API to grab stored messages.
+
 ## Running a python script in a conda environment with cron on OS X
 
 [https://stackoverflow.com/questions/36365801/run-a-crontab-job-using-an-anaconda-env](https://stackoverflow.com/questions/36365801/run-a-crontab-job-using-an-anaconda-env)
