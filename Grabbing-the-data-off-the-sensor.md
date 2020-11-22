@@ -34,6 +34,9 @@ When I started work on the separate application that creates the Data Source for
 
 While getting rid of the zombie processes was a good thing it didn't solve the problem. I have now reduced the keep alive from 900 seconds to 60 seconds (which is the default) and see how it does. Will also down the road try the storage integration which stores 7 days of data and offers a REST API to grab stored messages.
 
+11/22/2020
+Still dropping the connection maybe once or twice a day and losing at least one message. I created a topic on the ThingsNetwork forum to see if anyone else has experienced this.
+
 ## Running a python script in a conda environment with cron on OS X
 
 [https://stackoverflow.com/questions/36365801/run-a-crontab-job-using-an-anaconda-env](https://stackoverflow.com/questions/36365801/run-a-crontab-job-using-an-anaconda-env)
