@@ -1,3 +1,5 @@
+_This is obsolete, it concerns the V2 network_
+
 This was a breeze to set up and register to my account on the Things Network.
 
 The ID of my gateway is XXXXXXXXXXXXXX as specified here: https://www.thethingsnetwork.org/docs/gateways/thethingsindoor/
