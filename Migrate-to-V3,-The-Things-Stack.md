@@ -9,6 +9,7 @@ Plan on migrating the application, then the gateways (I have at least 2) and the
 1. Go to the new Console and choose North America: [https://console.cloud.thethings.network](https://console.cloud.thethings.network) and log in as me, using the TTN account I made a year ago.
 2. Create a new application equivalent of the old one, relatively straightforward.
 3. Migrate the Gateways, easy because I am using the Things Indoor Gateway. Just had to "Claim the gateway" which I think means that by supplying its EUI and the WiFi password from off the back I could establish ownership. Both of these were successful and I then had two gateways; there was a link to download a configuration file and I was thinking I would have to install this into the Gateway but no, simply by re-booting the gateway, it must have talked to its current server and magically configured itself and re-connected to the new V3 server. Both of them did that and I can see them in the console.
-4. Migrate the end devices....
+4. Migrate the end devices.... Hit a roadblock, registration needs LoraWAN version and other stuff I don't have for the RadioBridge sensors.
+
 
 
