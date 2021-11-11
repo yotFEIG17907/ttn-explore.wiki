@@ -14,5 +14,5 @@ Plan on migrating the application, then the gateways (I have at least 2) and the
 
 Today 11/11/2021, the three devices are still reporting to the old network. I deleted the old applications, gateways and devices. There is no way they can continue uploading messages to the old network after this.
 
-
+After doing this I rubbed the magnet over the side of the device and triggered it to report and now there is activity through both Gateways and the device itself. 2 out of the 3, nothing from 521a as yet.
 
