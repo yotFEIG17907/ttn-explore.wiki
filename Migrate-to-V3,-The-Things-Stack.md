@@ -12,5 +12,7 @@ Plan on migrating the application, then the gateways (I have at least 2) and the
 4. Migrate the end devices.... thought I hit a roadblock, registration needs LoraWAN version and other stuff I don't have for the RadioBridge sensors, but all I need to do is use the values that are used in V2 which they give right in the page. I just copied the DevEUI and so on for each sensor from V2 to V3, manually configuration works because I have only 3 sensors to migrate.
 5. All three devices supposedly registered but no activity seen as yet. These devices need to talk to my local gateways and then that should forward the messages to TTN (Community).
 
+Today 11/11/2021, the three devices are still reporting to the old network. I deleted the old applications, gateways and devices. There is no way they can continue uploading messages to the old network after this.
+
 
 
