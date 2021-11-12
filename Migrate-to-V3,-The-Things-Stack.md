@@ -16,3 +16,4 @@ Today 11/11/2021, the three devices are still reporting to the old network. I de
 
 After doing this I rubbed the magnet over the side of the device and triggered it to report and now there is activity through both Gateways and the device itself. 2 out of the 3, nothing from 521a as yet.
 
+Later 11/11/2021 -- later that same time finally got something from 521a.. So all three devices seem to be working through the gateways to the new console.
